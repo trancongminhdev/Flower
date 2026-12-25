@@ -1,0 +1,100 @@
+{
+  "common": {
+    "languageSwitcherLabel": "Chọn ngôn ngữ",
+    "backHome": "Trang chủ",
+    "backHomeMobile": "← Về trang chủ",
+    "closeNotification": "Đóng thông báo"
+  },
+  "loginPage": {
+    "showcaseAria": "Giới thiệu Vườn Hường",
+    "formAria": "Biểu mẫu đăng nhập",
+    "imageAltDesktop": "Bó hoa hồng, mẫu đơn và mao lương tông hồng phấn cắm trong bình gốm kem tại Vườn Hường",
+    "imageAltMobile": "Bó hoa hồng tông hồng phấn tại Vườn Hường",
+    "deliveryBadge": "Giao nhanh 2H",
+    "collectionBadge": "Bộ sưu tập tông hường",
+    "heroTitlePrefix": "Gửi trọn yêu thương qua",
+    "heroTitleAccent": "từng cánh hoa",
+    "heroSubtitle": "Mỗi bó hoa được chọn lọc và bó tay thủ công mỗi sáng, giữ trọn sắc hồng tươi mới khi trao tận tay người thương.",
+    "mobileTagline": "Sắc hồng tươi mới mỗi ngày",
+    "memberBadge": "Ưu đãi thành viên",
+    "highlights": {
+      "ratingValue": "4.9/5",
+      "ratingLabel": "Đánh giá",
+      "deliveredValue": "12K+",
+      "deliveredLabel": "Bó hoa đã giao",
+      "freshValue": "100%",
+      "freshLabel": "Hoa tươi trong ngày"
+    },
+    "footerCopyright": "© 2026 Vườn Hường Flower Atelier",
+    "footerHotline": "Hỗ trợ: 1900 8868",
+    "footerHours": "Mở cửa 7:00 – 22:00"
+  },
+  "auth": {
+    "backToLogin": "Quay lại đăng nhập",
+    "modes": {
+      "login": {
+        "title": "Chào mừng trở lại",
+        "subtitle": "Đăng nhập để theo dõi đơn hoa, lưu địa chỉ người nhận và hưởng ưu đãi thành viên.",
+        "cta": "Đăng nhập"
+      },
+      "register": {
+        "title": "Tạo tài khoản mới",
+        "subtitle": "Tham gia Vườn Hường để nhận ngay voucher giảm 10% cho bó hoa đầu tiên.",
+        "cta": "Đăng ký tài khoản"
+      },
+      "forgot": {
+        "title": "Quên mật khẩu?",
+        "subtitle": "Nhập email hoặc số điện thoại của bạn, chúng tôi sẽ gửi liên kết đặt lại mật khẩu.",
+        "cta": "Gửi liên kết khôi phục"
+      }
+    },
+    "fields": {
+      "fullNameLabel": "Họ và tên",
+      "fullNamePlaceholder": "VD: Nguyễn Minh Anh",
+      "identifierLabel": "Email hoặc số điện thoại",
+      "identifierPlaceholder": "ban@email.com hoặc 0901234567",
+      "passwordLabel": "Mật khẩu",
+      "passwordPlaceholderLogin": "Nhập mật khẩu của bạn",
+      "passwordPlaceholderRegister": "Tối thiểu 6 ký tự",
+      "rememberMe": "Ghi nhớ đăng nhập",
+      "forgotPassword": "Quên mật khẩu?",
+      "showPassword": "Hiện mật khẩu",
+      "hidePassword": "Ẩn mật khẩu"
+    },
+    "errors": {
+      "fullNameRequired": "Vui lòng nhập họ và tên của bạn.",
+      "identifierRequiredForgot": "Vui lòng nhập email hoặc số điện thoại đã đăng ký.",
+      "identifierRequired": "Vui lòng nhập email hoặc số điện thoại.",
+      "identifierInvalid": "Định dạng chưa đúng (VD: ten@email.com hoặc 0901234567).",
+      "passwordRequired": "Vui lòng nhập mật khẩu.",
+      "passwordMinLength": "Mật khẩu cần tối thiểu 6 ký tự."
+    },
+    "submitting": "Đang xử lý...",
+    "divider": "hoặc tiếp tục với",
+    "footer": {
+      "noAccount": "Chưa có tài khoản?",
+      "registerNow": "Đăng ký ngay",
+      "hasAccount": "Đã có tài khoản?",
+      "login": "Đăng nhập",
+      "rememberPassword": "Nhớ mật khẩu rồi?",
+      "loginNow": "Đăng nhập ngay"
+    },
+    "banners": {
+      "loginSuccessTitle": "Đăng nhập thành công (bản demo)",
+      "loginSuccessDesc": "Chào mừng bạn quay lại Vườn Hường với tài khoản {value}.",
+      "registerSuccessTitle": "Tạo tài khoản thành công (bản demo)",
+      "registerSuccessDesc": "Đã sẵn sàng ưu đãi thành viên mới cho {value}.",
+      "forgotInfoTitle": "Đã gửi hướng dẫn khôi phục (bản demo)",
+      "forgotInfoDesc": "Vui lòng kiểm tra {value} để đặt lại mật khẩu của bạn.",
+      "socialTitle": "Kết nối với {provider} (bản demo)",
+      "socialDesc": "Đây là giao diện mẫu — bạn có thể gắn OAuth {provider} khi tích hợp backend."
+    }
+  },
+  "notFound": {
+    "badge": "Lạc lối giữa vườn hoa",
+    "title": "Không tìm thấy trang này",
+    "description": "Đường dẫn bạn truy cập có thể đã thay đổi hoặc không còn tồn tại. Vui lòng quay về trang đăng nhập nhé.",
+    "backToLogin": "Về trang đăng nhập",
+    "hint": "Mã lỗi 404 • Vườn Hường Flower Atelier"
+  }
+}

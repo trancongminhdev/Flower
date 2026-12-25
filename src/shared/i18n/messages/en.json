@@ -1,0 +1,100 @@
+{
+  "common": {
+    "languageSwitcherLabel": "Choose language",
+    "backHome": "Home",
+    "backHomeMobile": "← Back to home",
+    "closeNotification": "Close notification"
+  },
+  "loginPage": {
+    "showcaseAria": "About Vườn Hường",
+    "formAria": "Sign in form",
+    "imageAltDesktop": "A blush pink bouquet of garden roses, peonies, and ranunculus in a ribbed cream ceramic vase at Vườn Hường",
+    "imageAltMobile": "Blush pink rose bouquet at Vườn Hường",
+    "deliveryBadge": "2H Delivery",
+    "collectionBadge": "Blush Pink Collection",
+    "heroTitlePrefix": "Send heartfelt love with",
+    "heroTitleAccent": "every petal",
+    "heroSubtitle": "Each bouquet is hand-selected and thoughtfully tied every morning, delivered fresh in signature blush tones.",
+    "mobileTagline": "Fresh blush blooms every day",
+    "memberBadge": "Member perks",
+    "highlights": {
+      "ratingValue": "4.9/5",
+      "ratingLabel": "Rating",
+      "deliveredValue": "12K+",
+      "deliveredLabel": "Bouquets delivered",
+      "freshValue": "100%",
+      "freshLabel": "Fresh daily"
+    },
+    "footerCopyright": "© 2026 Vườn Hường Flower Atelier",
+    "footerHotline": "Support: 1900 8868",
+    "footerHours": "Open 7:00 – 22:00"
+  },
+  "auth": {
+    "backToLogin": "Back to sign in",
+    "modes": {
+      "login": {
+        "title": "Welcome back",
+        "subtitle": "Sign in to track your flower orders, save delivery addresses, and enjoy member perks.",
+        "cta": "Sign in"
+      },
+      "register": {
+        "title": "Create an account",
+        "subtitle": "Join Vườn Hường and receive 10% off your very first hand-tied bouquet.",
+        "cta": "Create account"
+      },
+      "forgot": {
+        "title": "Forgot password?",
+        "subtitle": "Enter your email or phone number and we will send you a password reset link.",
+        "cta": "Send reset link"
+      }
+    },
+    "fields": {
+      "fullNameLabel": "Full name",
+      "fullNamePlaceholder": "e.g. Sarah Nguyen",
+      "identifierLabel": "Email or phone number",
+      "identifierPlaceholder": "you@email.com or 0901234567",
+      "passwordLabel": "Password",
+      "passwordPlaceholderLogin": "Enter your password",
+      "passwordPlaceholderRegister": "At least 6 characters",
+      "rememberMe": "Remember me",
+      "forgotPassword": "Forgot password?",
+      "showPassword": "Show password",
+      "hidePassword": "Hide password"
+    },
+    "errors": {
+      "fullNameRequired": "Please enter your full name.",
+      "identifierRequiredForgot": "Please enter your registered email or phone number.",
+      "identifierRequired": "Please enter your email or phone number.",
+      "identifierInvalid": "Invalid format (e.g. name@email.com or 0901234567).",
+      "passwordRequired": "Please enter your password.",
+      "passwordMinLength": "Password must be at least 6 characters."
+    },
+    "submitting": "Processing...",
+    "divider": "or continue with",
+    "footer": {
+      "noAccount": "Don't have an account?",
+      "registerNow": "Sign up now",
+      "hasAccount": "Already have an account?",
+      "login": "Sign in",
+      "rememberPassword": "Remember your password?",
+      "loginNow": "Sign in now"
+    },
+    "banners": {
+      "loginSuccessTitle": "Signed in successfully (demo)",
+      "loginSuccessDesc": "Welcome back to Vườn Hường as {value}.",
+      "registerSuccessTitle": "Account created successfully (demo)",
+      "registerSuccessDesc": "Your welcome perk is ready for {value}.",
+      "forgotInfoTitle": "Reset instructions sent (demo)",
+      "forgotInfoDesc": "Please check {value} to reset your password.",
+      "socialTitle": "Connect with {provider} (demo)",
+      "socialDesc": "This is a UI demo — attach {provider} OAuth when integrating your backend."
+    }
+  },
+  "notFound": {
+    "badge": "Lost in the flower garden",
+    "title": "Page not found",
+    "description": "The page you are looking for may have been moved or no longer exists. Please return to the sign in page.",
+    "backToLogin": "Back to sign in",
+    "hint": "Error 404 • Vườn Hường Flower Atelier"
+  }
+}
