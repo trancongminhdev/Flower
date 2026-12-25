@@ -1,0 +1,661 @@
+{
+  "common": {
+    "languageSwitcherLabel": "Choose language",
+    "backHome": "Home",
+    "backHomeMobile": "← Back to home",
+    "closeNotification": "Close notification",
+    "showPassword": "Show password",
+    "hidePassword": "Hide password"
+  },
+  "loginPage": {
+    "showcaseAria": "About Vườn Hường",
+    "formAria": "Sign in form",
+    "imageAltDesktop": "A blush pink bouquet of garden roses, peonies, and ranunculus in a ribbed cream ceramic vase at Vườn Hường",
+    "imageAltMobile": "Blush pink rose bouquet at Vườn Hường",
+    "deliveryBadge": "2H Delivery",
+    "collectionBadge": "Blush Pink Collection",
+    "heroTitlePrefix": "Send heartfelt love with",
+    "heroTitleAccent": "every petal",
+    "heroSubtitle": "Each bouquet is hand-selected and thoughtfully tied every morning, delivered fresh in signature blush tones.",
+    "mobileTagline": "Fresh blush blooms every day",
+    "memberBadge": "Member perks",
+    "highlights": {
+      "ratingValue": "4.9/5",
+      "ratingLabel": "Rating",
+      "deliveredValue": "12K+",
+      "deliveredLabel": "Bouquets delivered",
+      "freshValue": "100%",
+      "freshLabel": "Fresh daily"
+    },
+    "footerCopyright": "© 2026 Vườn Hường Flower Atelier",
+    "footerHotline": "Support: 1900 8868",
+    "footerHours": "Open 7:00 – 22:00"
+  },
+  "auth": {
+    "backToLogin": "Back to sign in",
+    "modes": {
+      "login": {
+        "title": "Welcome back",
+        "subtitle": "Sign in to track your flower orders, save delivery addresses, and enjoy member perks.",
+        "cta": "Sign in"
+      },
+      "register": {
+        "title": "Create an account",
+        "subtitle": "Join Vườn Hường and receive 10% off your very first hand-tied bouquet.",
+        "cta": "Create account"
+      },
+      "forgot": {
+        "title": "Forgot password?",
+        "subtitle": "Enter your email or phone number and we will send you a password reset link.",
+        "cta": "Send reset link"
+      }
+    },
+    "fields": {
+      "fullNameLabel": "Full name",
+      "fullNamePlaceholder": "e.g. Sarah Nguyen",
+      "identifierLabel": "Email or phone number",
+      "identifierPlaceholder": "you@email.com or 0901234567",
+      "passwordLabel": "Password",
+      "passwordPlaceholderLogin": "Enter your password",
+      "passwordPlaceholderRegister": "At least 6 characters",
+      "rememberMe": "Remember me",
+      "forgotPassword": "Forgot password?"
+    },
+    "errors": {
+      "fullNameRequired": "Please enter your full name.",
+      "identifierRequiredForgot": "Please enter your registered email or phone number.",
+      "identifierRequired": "Please enter your email or phone number.",
+      "identifierInvalid": "Invalid format (e.g. name@email.com or 0901234567).",
+      "passwordRequired": "Please enter your password.",
+      "passwordMinLength": "Password must be at least 6 characters."
+    },
+    "submitting": "Processing...",
+    "divider": "or continue with",
+    "footer": {
+      "noAccount": "Don't have an account?",
+      "registerNow": "Sign up now",
+      "hasAccount": "Already have an account?",
+      "login": "Sign in",
+      "rememberPassword": "Remember your password?",
+      "loginNow": "Sign in now"
+    },
+    "banners": {
+      "loginSuccessTitle": "Signed in successfully (demo)",
+      "loginSuccessDesc": "Welcome back to Vườn Hường as {value}.",
+      "registerSuccessTitle": "Account created successfully (demo)",
+      "registerSuccessDesc": "Your welcome perk is ready for {value}.",
+      "forgotInfoTitle": "Reset instructions sent (demo)",
+      "forgotInfoDesc": "Please check {value} to reset your password.",
+      "socialTitle": "Connect with {provider} (demo)",
+      "socialDesc": "This is a UI demo — attach {provider} OAuth when integrating your backend."
+    }
+  },
+  "notFound": {
+    "badge": "Lost in the flower garden",
+    "title": "Page not found",
+    "description": "The page you are looking for may have been moved or no longer exists. Please return to the sign in page.",
+    "backToLogin": "Back to sign in",
+    "hint": "Error 404 • Vườn Hường Flower Atelier"
+  },
+  "home": {
+    "header": {
+      "announcement": "Free 2H delivery on orders from 500,000₫",
+      "hotlineLabel": "Hotline:",
+      "brandHomeAria": "Vườn Hường - Home",
+      "mainNavAria": "Main navigation",
+      "searchAria": "Search bouquets",
+      "accountAria": "My account",
+      "cartAria": "Shopping cart, {count} items",
+      "nav": {
+        "home": "Home",
+        "occasions": "Gift occasions",
+        "collections": "Collections",
+        "story": "Our story",
+        "contact": "Contact"
+      },
+      "login": "Sign in",
+      "register": "Join membership",
+      "mobileMenu": {
+        "open": "Open menu",
+        "close": "Close menu",
+        "navAria": "Mobile navigation"
+      }
+    },
+    "hero": {
+      "badge": "Fresh floral collection daily",
+      "titleLine1": "Send heartfelt love",
+      "titleLine2": "through every petal",
+      "description": "Every bouquet is hand-selected and tied by hand each morning, wrapping fresh blush tones to deliver your love to someone special.",
+      "ctaPrimary": "Explore collections",
+      "ctaSecondary": "Request custom flowers",
+      "stats": {
+        "delivered": {
+          "value": "12K+",
+          "label": "Bouquets delivered"
+        },
+        "rating": {
+          "value": "4.9/5",
+          "label": "Customer rating"
+        },
+        "experience": {
+          "value": "5+ years",
+          "label": "Floral design experience"
+        }
+      },
+      "imageAlt": "Blush pink roses arranged in a ceramic vase at Vườn Hường",
+      "fresh": {
+        "title": "Fresh flowers daily",
+        "description": "Selected from 5 AM"
+      },
+      "delivery": {
+        "title": "2H delivery",
+        "description": "Inner Ho Chi Minh City"
+      }
+    },
+    "categories": {
+      "eyebrow": "Gift occasions",
+      "title": "Flowers for every moment",
+      "description": "From weddings and birthdays to heartfelt condolences — every occasion has a bouquet made just for you.",
+      "viewCollection": "View collection",
+      "items": {
+        "wedding": {
+          "label": "Wedding flowers",
+          "count": "45 designs",
+          "description": "Elegant and refined for your big day"
+        },
+        "birthday": {
+          "label": "Birthdays",
+          "count": "32 designs",
+          "description": "Bright, cheerful and joyful"
+        },
+        "opening": {
+          "label": "Grand openings",
+          "count": "28 designs",
+          "description": "Lucky and prosperous"
+        },
+        "mother": {
+          "label": "For mom",
+          "count": "40 designs",
+          "description": "Gentle, warm and loving"
+        },
+        "anniversary": {
+          "label": "Anniversaries",
+          "count": "35 designs",
+          "description": "Romantic, capturing the moment"
+        },
+        "condolence": {
+          "label": "Sympathy flowers",
+          "count": "22 designs",
+          "description": "Gentle and sincere"
+        }
+      },
+      "viewAll": "View all"
+    },
+    "featured": {
+      "eyebrow": "Featured collection",
+      "title": "Most-loved bouquets",
+      "description": "Chosen most by our customers this week, each bouquet is hand-tied fresh on the day.",
+      "viewAll": "View all"
+    },
+    "newArrivals": {
+      "eyebrow": "New this week",
+      "title": "Fresh arrivals just landed",
+      "description": "The newest bouquets just arrived in store, ready for 2-hour delivery within Ho Chi Minh City.",
+      "viewAll": "View all"
+    },
+    "products": {
+      "hongPhanPrima": {
+        "title": "Prima Blush Rose",
+        "category": "Roses",
+        "badge": "Bestseller"
+      },
+      "mauDonHongNhung": {
+        "title": "Velvet Pink Peony",
+        "category": "Peonies",
+        "badge": "Favourite"
+      },
+      "camTuCauMo": {
+        "title": "Apricot Hydrangea",
+        "category": "Hydrangeas",
+        "badge": "15% off"
+      },
+      "thuocDuocPastel": {
+        "title": "Pastel Dahlia",
+        "category": "Seasonal flowers",
+        "badge": "New"
+      },
+      "hongDoHuyenBi": {
+        "title": "Mystic Red Rose",
+        "category": "Roses",
+        "badge": "New"
+      },
+      "hongTrangTinhKhoi": {
+        "title": "Pure White Rose",
+        "category": "Roses",
+        "badge": "New"
+      },
+      "huongDuongNangMai": {
+        "title": "Morning Sun Sunflower",
+        "category": "Sunflowers",
+        "badge": "New"
+      },
+      "lanHoDiepTrang": {
+        "title": "White Phalaenopsis Orchid",
+        "category": "Orchids",
+        "badge": "Premium"
+      },
+      "tulipDaoHong": {
+        "title": "Peach Tulip",
+        "category": "Seasonal flowers",
+        "badge": "New"
+      },
+      "mauDonTrangNga": {
+        "title": "Ivory Peony",
+        "category": "Peonies",
+        "badge": "Premium"
+      },
+      "camTuCauBacHa": {
+        "title": "Mint Hydrangea",
+        "category": "Hydrangeas",
+        "badge": "New"
+      },
+      "hongDaoNangSom": {
+        "title": "Peach Dawn Rose",
+        "category": "Roses",
+        "badge": "Bestseller"
+      },
+      "card": {
+        "sold": "Sold {count}",
+        "choose": "Choose flowers",
+        "viewAria": "View {title}",
+        "wishlistAria": "Save {title} to favourites"
+      }
+    },
+    "promo": {
+      "badge": "This month's offer",
+      "title": "Up to 20% off bridal flowers",
+      "description": "Pre-order this month's bridal collection and get a 20% voucher for all premium wedding bouquets.",
+      "benefits": {
+        "orderMinimum": "Valid on orders from 500,000₫",
+        "freeDelivery": "Free delivery within Ho Chi Minh City",
+        "handwrittenCard": "Complimentary handwritten greeting card"
+      },
+      "cta": "Shop now",
+      "note": "Valid until Dec 31 · While supplies last",
+      "imageAlt": "Blush pink bridal bouquet on promotion",
+      "discount": "-20%",
+      "discountLabel": "Bridal flowers"
+    },
+    "about": {
+      "imageAlt": "Vườn Hường florist perfecting a blush pink rose bouquet",
+      "since": "Since 2020",
+      "statValue": "12K+",
+      "statLabel": "Bouquets delivered",
+      "eyebrow": "Vườn Hường story",
+      "title": "Every bouquet is a love letter, beautifully wrapped",
+      "description": "Starting as a small flower shop in 2020, Vườn Hường brings thoughtfully cared-for, fresh bouquets every day, delivered straight to your loved one's hands.",
+      "paragraph": "We believe the finest gift lies not only in the colours of the flowers but also in the heart of the sender. That's why every bouquet is handcrafted by Vườn Hường florists, carefully balancing each shade and paired with a handwritten card.",
+      "commitments": {
+        "fresh": "Flowers sourced fresh every morning from Đà Lạt farms",
+        "artisan": "Florists with over 5 years of experience, attentive to every detail",
+        "onTime": "On-time delivery with a bouquet photo before hand-over"
+      },
+      "cta": "Talk to Vườn Hường",
+      "note": "More than 12,000 customers have trusted us"
+    },
+    "howItWorks": {
+      "eyebrow": "Easy ordering",
+      "title": "Just 3 steps to send your love",
+      "description": "No long waits — pick your favourite bouquet and let Vườn Hường take care of the rest.",
+      "steps": {
+        "step1": {
+          "title": "Choose your bouquet",
+          "description": "Browse the collection or message us for recommendations based on occasion, style and budget."
+        },
+        "step2": {
+          "title": "Add your heartfelt message",
+          "description": "Pick a greeting card, add your note and recipient address. Vườn Hường handles the rest."
+        },
+        "step3": {
+          "title": "Delivered right on time",
+          "description": "Our florists finish your bouquet the same day and hand-deliver within 2 hours in inner Ho Chi Minh City."
+        }
+      }
+    },
+    "testimonials": {
+      "eyebrow": "What customers say",
+      "title": "Loved, one bouquet at a time",
+      "description": "Thousands of thank-you notes reach Vườn Hường every day. Here are a few heartfelt words from our customers.",
+      "ratingAria": "Rated {rating} out of 5 stars",
+      "items": {
+        "item1": {
+          "name": "Lan Anh",
+          "role": "Loyal customer",
+          "quote": "The flowers arrived fresh and right on time, and the colours looked just like the photo. The team was so attentive — I'll definitely be back."
+        },
+        "item2": {
+          "name": "Minh Đức",
+          "role": "New customer",
+          "quote": "Delivered in just 2 hours, fresh and carefully wrapped. The recipient loved it as soon as they opened it — thank you, Vườn Hường!"
+        },
+        "item3": {
+          "name": "Thùy Trang",
+          "role": "Business customer",
+          "quote": "Our company often orders opening-congratulation flowers from Vườn Hường. Elegant designs and always delivered on time."
+        }
+      }
+    },
+    "instagram": {
+      "eyebrow": "Instagram",
+      "title": "Moments at Vườn Hường",
+      "description": "Follow our new bouquets every day and share your moments with us.",
+      "follow": "Follow on Instagram",
+      "photoAria": "View flower photo {number} on Instagram",
+      "alt": "Floral moments at Vườn Hường"
+    },
+    "faq": {
+      "eyebrow": "Q&A",
+      "title": "Things you may want to know",
+      "description": "If you need more information about ordering, delivery or flower care, reach out to us any time.",
+      "cta": "Get advice",
+      "items": {
+        "q1": {
+          "question": "How fast does Vườn Hường deliver?",
+          "answer": "We deliver within 2 hours in inner Ho Chi Minh City for orders placed before 12 PM. For urgent orders, our team will contact you to confirm the exact delivery time as soon as we receive the order."
+        },
+        "q2": {
+          "question": "How long do the fresh flowers last?",
+          "answer": "Each bouquet is hand-tied on the day and can stay fresh for 5–7 days if you trim the stems, change the water daily and keep the flowers in a cool spot away from direct sunlight."
+        },
+        "q3": {
+          "question": "Can I order flowers for large events?",
+          "answer": "Yes. We accept pre-orders for bridal, grand-opening and corporate events 3–5 days in advance so we can prepare materials and custom designs."
+        },
+        "q4": {
+          "question": "What is Vườn Hường's return policy?",
+          "answer": "Because fresh flowers are fragile, we offer replacement or refund if the flowers arrive damaged or do not match the ordered design at the time of receipt."
+        },
+        "q5": {
+          "question": "Can I include a card and message?",
+          "answer": "You can leave a message when ordering. Vườn Hường will write a complimentary greeting card and include it with the bouquet exactly as you wish."
+        }
+      }
+    },
+    "newsletter": {
+      "eyebrow": "Member perks",
+      "title": "Get a 10% voucher for your first bouquet",
+      "description": "Subscribe to our newsletter for weekly collection updates and exclusive offers for Vườn Hường members.",
+      "badge": "Welcome gift for new members",
+      "disclaimer": "No spam. You can unsubscribe at any time.",
+      "form": {
+        "success": "Thank you! Your 10% voucher has been sent to your email.",
+        "emailLabel": "Your email",
+        "emailPlaceholder": "Enter your email",
+        "submit": "Get voucher"
+      }
+    },
+    "contact": {
+      "eyebrow": "Contact",
+      "title": "Need advice? We're always here",
+      "description": "Leave a message or call our hotline, and the Vườn Hường team will respond within 30 minutes to help you choose the perfect bouquet.",
+      "info": {
+        "hotline": {
+          "label": "Hotline",
+          "value": "1900 8868"
+        },
+        "email": {
+          "label": "Email",
+          "value": "lienhe@vuonhuong.com"
+        },
+        "store": {
+          "label": "Store",
+          "value": "123 Vo Van Tan, District 3, Ho Chi Minh City"
+        },
+        "hours": {
+          "label": "Opening hours",
+          "value": "7:00 – 22:00 (Mon – Sun)"
+        }
+      },
+      "formTitle": "Send us a message",
+      "formDescription": "Fill in the details below and we'll get back to you with free advice.",
+      "form": {
+        "successTitle": "We've received your message",
+        "successDescription": "The Vườn Hường team will contact you within 30 minutes to help you choose the perfect bouquet.",
+        "sendAnother": "Send another message",
+        "nameLabel": "Full name",
+        "namePlaceholder": "Enter your full name",
+        "phoneLabel": "Phone number",
+        "phonePlaceholder": "0901 234 567",
+        "occasionLabel": "Gift occasion",
+        "occasions": {
+          "birthday": "Birthday",
+          "wedding": "Wedding flowers",
+          "anniversary": "Anniversary",
+          "opening": "Grand opening",
+          "other": "Other occasion"
+        },
+        "messageLabel": "Message",
+        "messagePlaceholder": "Tell us who you'd like to send this bouquet to...",
+        "submit": "Send inquiry"
+      }
+    },
+    "footer": {
+      "description": "Every bouquet is hand-selected and tied by hand each morning, bringing fresh blush blooms to every loving moment.",
+      "instagramAria": "Vườn Hường on Instagram",
+      "facebookAria": "Vườn Hường on Facebook",
+      "hotlineAria": "Call Vườn Hường hotline",
+      "exploreTitle": "Explore",
+      "supportTitle": "Support",
+      "contactTitle": "Contact",
+      "support": {
+        "faq": "FAQ",
+        "contact": "Contact us",
+        "delivery": "Delivery policy",
+        "login": "Sign in",
+        "register": "Join membership"
+      },
+      "copyright": "© 2026 Vườn Hường Flower Atelier. All rights reserved."
+    }
+  },
+  "collections": {
+    "meta": {
+      "title": "Fresh Flower Collection | Vườn Hường",
+      "description": "Discover hand-selected fresh bouquets at Vườn Hường — roses, peonies, hydrangeas, orchids and more, with 2H delivery."
+    },
+    "hero": {
+      "eyebrow": "Vườn Hường Collection",
+      "title": "Every bouquet is a love letter",
+      "titleAccent": "wrapped in bloom",
+      "description": "Over 40 seasonal designs hand-tied every morning. Filter by flower family and price range to find the perfect bouquet for someone special.",
+      "breadcrumbHome": "Home",
+      "breadcrumbCurrent": "Collection",
+      "imageAlt": "Blush pink rose and peony bouquet at Vườn Hường",
+      "stats": {
+        "designsValue": "40+",
+        "designsLabel": "Seasonal designs",
+        "freshValue": "100%",
+        "freshLabel": "Fresh flowers daily",
+        "deliveryValue": "2H",
+        "deliveryLabel": "Express city delivery"
+      },
+      "sealTitle": "Handpicked every morning",
+      "sealSubtitle": "by Vườn Hường florists",
+      "breadcrumbAria": "Breadcrumb",
+      "atelierBadge": "Vườn Hường Atelier"
+    },
+    "toolbar": {
+      "searchLabel": "Search bouquets",
+      "searchPlaceholder": "Search by flower name or family...",
+      "sortLabel": "Sort by",
+      "filterToggle": "Filters",
+      "filterClose": "Close filters",
+      "results": "{count} bouquets",
+      "resultsOne": "1 bouquet",
+      "clear": "Clear all",
+      "activeFilters": "Active filters",
+      "showing": "Showing {shown} of {total} bouquets",
+      "showMore": "Show more bouquets",
+      "emptyTitle": "No matching bouquets found",
+      "emptyDescription": "Try a different keyword or clear some filters to explore more floral designs.",
+      "emptyCta": "View all bouquets"
+    },
+    "filters": {
+      "categoryTitle": "Flower family",
+      "priceTitle": "Price range",
+      "all": "All",
+      "categories": {
+        "roses": "Roses",
+        "peonies": "Peonies",
+        "hydrangeas": "Hydrangeas",
+        "seasonal": "Seasonal flowers",
+        "sunflowers": "Sunflowers",
+        "orchids": "Orchids"
+      },
+      "prices": {
+        "under": "Under {amount}",
+        "mid": "{min} – {max}",
+        "over": "Over {amount}"
+      },
+      "sortOptions": {
+        "featured": "Featured",
+        "priceAsc": "Price: low to high",
+        "priceDesc": "Price: high to low",
+        "rating": "Top rated",
+        "bestSelling": "Best selling"
+      },
+      "categoriesAria": "Filter by flower family",
+      "pricesAria": "Filter by price range"
+    },
+    "perks": {
+      "eyebrow": "The Vườn Hường promise",
+      "title": "Fresh flowers delivered with care",
+      "items": {
+        "delivery": {
+          "title": "2-hour express delivery",
+          "description": "Order before 20:00 and your flowers arrive the very same day."
+        },
+        "fresh": {
+          "title": "Handpicked fresh every morning",
+          "description": "Every stem is inspected by our florists before arranging."
+        },
+        "card": {
+          "title": "Complimentary handwritten card",
+          "description": "Share your message and we will write it by hand and tuck it in."
+        }
+      }
+    },
+    "cta": {
+      "eyebrow": "Bespoke floral design",
+      "title": "Can't find your dream bouquet?",
+      "description": "Tell our florists your preferred palette, occasion, and budget — we will design a one-of-a-kind bouquet for someone special.",
+      "primary": "Talk to a florist",
+      "secondary": "Browse all bouquets"
+    },
+    "detail": {
+      "breadcrumbHome": "Home",
+      "breadcrumbCollections": "Collection",
+      "galleryAria": "Photos of {title} bouquet",
+      "thumbnailAria": "View photo {index} of {title}",
+      "viewToneTop": "Full view",
+      "viewToneCenter": "Close up",
+      "viewToneBottom": "Wrapping",
+      "viewToneRose": "Blush tone",
+      "ratingAria": "Rated {rating} out of 5 stars",
+      "sold": "Sold {count}",
+      "descriptionHeading": "About this bouquet",
+      "sizeLabel": "Choose a size",
+      "sizes": {
+        "standard": {
+          "label": "Classic",
+          "note": "15–20 stems"
+        },
+        "deluxe": {
+          "label": "Deluxe",
+          "note": "25–30 stems"
+        },
+        "grand": {
+          "label": "Grand",
+          "note": "35–40 stems"
+        }
+      },
+      "sizeDeltaNote": "+{amount}",
+      "quantity": "Quantity",
+      "decreaseQty": "Decrease quantity",
+      "increaseQty": "Increase quantity",
+      "addToCart": "Add to cart",
+      "added": "Added {quantity} bouquets to your cart (demo)",
+      "wishlist": "Add to favourites",
+      "wishlisted": "Saved to favourites",
+      "deliveryNote": "Order before 20:00 today for 2-hour delivery within the city.",
+      "benefits": {
+        "delivery": "Free express delivery on orders from 500,000₫",
+        "fresh": "100% fresh flowers arranged same day",
+        "card": "Complimentary handwritten gift card"
+      },
+      "detailsTitle": "Bouquet details",
+      "details": {
+        "category": "Flower family",
+        "occasion": "Best for",
+        "care": "Care guide",
+        "careValue": "Keep in fresh water, trim stems every 2 days, and avoid direct sunlight."
+      },
+      "deliveryTitle": "Delivery & returns",
+      "deliveryInfo": "2H express delivery in the city with photo confirmation before handover. Free replacement within 24H if flowers arrive wilted.",
+      "relatedTitle": "You may also love",
+      "relatedDescription": "More blush-toned bouquets our customers adore at Vườn Hường.",
+      "viewAll": "View full collection",
+      "breadcrumbAria": "Breadcrumb",
+      "relatedEyebrow": "More to love"
+    },
+    "products": {
+      "hongPhanPrima": {
+        "description": "Prima Blush Rose pairs soft velvet-pink garden roses with eucalyptus and delicate white filler blooms for an elegant bouquet made for confessions and anniversaries.",
+        "occasion": "Confession · Anniversary · Birthday"
+      },
+      "mauDonHongNhung": {
+        "description": "Velvet Pink Peony opens in layers of silky petals, accented with white baby's breath and blush silk wrap — a favourite for anniversaries and thank-you moments.",
+        "occasion": "Anniversary · Wedding · For mom"
+      },
+      "camTuCauMo": {
+        "description": "Apricot Hydrangea brings plump, cloud-like blooms in warm apricot tones for a soft, sweet impression. A lovely match for birthdays and warm wishes.",
+        "occasion": "Birthday · Opening · For mom"
+      },
+      "thuocDuocPastel": {
+        "description": "Pastel Dahlia blends soft seasonal hues for a fresh, early-spring feel. A seasonal bouquet for gentle celebrations and heartwarming messages.",
+        "occasion": "Birthday · Thank you · Congratulations"
+      },
+      "hongDoHuyenBi": {
+        "description": "Mystic Red Rose stands out with deep velvet-red petals and a warm, sensual fragrance — designed for unforgettable romantic moments.",
+        "occasion": "Confession · Anniversary · Valentine"
+      },
+      "hongTrangTinhKhoi": {
+        "description": "Pure White Rose carries a clean, serene elegance like a quiet promise. Wrapped in ivory paper and sheer ribbon for a timeless finish.",
+        "occasion": "Wedding · Proposal · For mom"
+      },
+      "huongDuongNangMai": {
+        "description": "Morning Sun Sunflower glows like rays of sunshine, a symbol of joy and positivity. A joyful gift for openings, promotions, and birthdays.",
+        "occasion": "Opening · Congratulations · Birthday"
+      },
+      "lanHoDiepTrang": {
+        "description": "White Phalaenopsis Orchid is refined and graceful with glossy leaves and premium wrapping — an elegant gift for partners and loved ones.",
+        "occasion": "Opening · Corporate gift · For mom"
+      },
+      "tulipDaoHong": {
+        "description": "Peach Tulip brings sweet peach-pink tones, graceful stems, and long-lasting freshness. A petite bouquet to brighten someone's morning.",
+        "occasion": "For mom · Thank you · Congratulations"
+      },
+      "mauDonTrangNga": {
+        "description": "Ivory Peony offers classic beauty with plush petals and a light fragrance. Wrapped in luxurious cream silk for the most important milestones.",
+        "occasion": "Wedding · Anniversary · Corporate gift"
+      },
+      "camTuCauBacHa": {
+        "description": "Mint Hydrangea pairs cool mint-green blooms with tiny white flowers for a calm, garden-fresh feeling, like an early morning stroll.",
+        "occasion": "Thank you · Birthday · Congratulations"
+      },
+      "hongDaoNangSom": {
+        "description": "Peach Dawn Rose glows with warm dawn-pink petals. Each stem is hand-selected for heartfelt everyday gifting.",
+        "occasion": "Confession · Birthday · Thank you"
+      }
+    }
+  }
+}

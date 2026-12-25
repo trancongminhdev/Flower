@@ -1,0 +1,661 @@
+{
+  "common": {
+    "languageSwitcherLabel": "Chọn ngôn ngữ",
+    "backHome": "Trang chủ",
+    "backHomeMobile": "← Về trang chủ",
+    "closeNotification": "Đóng thông báo",
+    "showPassword": "Hiện mật khẩu",
+    "hidePassword": "Ẩn mật khẩu"
+  },
+  "loginPage": {
+    "showcaseAria": "Giới thiệu Vườn Hường",
+    "formAria": "Biểu mẫu đăng nhập",
+    "imageAltDesktop": "Bó hoa hồng, mẫu đơn và mao lương tông hồng phấn cắm trong bình gốm kem tại Vườn Hường",
+    "imageAltMobile": "Bó hoa hồng tông hồng phấn tại Vườn Hường",
+    "deliveryBadge": "Giao nhanh 2H",
+    "collectionBadge": "Bộ sưu tập tông hường",
+    "heroTitlePrefix": "Gửi trọn yêu thương qua",
+    "heroTitleAccent": "từng cánh hoa",
+    "heroSubtitle": "Mỗi bó hoa được chọn lọc và bó tay thủ công mỗi sáng, giữ trọn sắc hồng tươi mới khi trao tận tay người thương.",
+    "mobileTagline": "Sắc hồng tươi mới mỗi ngày",
+    "memberBadge": "Ưu đãi thành viên",
+    "highlights": {
+      "ratingValue": "4.9/5",
+      "ratingLabel": "Đánh giá",
+      "deliveredValue": "12K+",
+      "deliveredLabel": "Bó hoa đã giao",
+      "freshValue": "100%",
+      "freshLabel": "Hoa tươi trong ngày"
+    },
+    "footerCopyright": "© 2026 Vườn Hường Flower Atelier",
+    "footerHotline": "Hỗ trợ: 1900 8868",
+    "footerHours": "Mở cửa 7:00 – 22:00"
+  },
+  "auth": {
+    "backToLogin": "Quay lại đăng nhập",
+    "modes": {
+      "login": {
+        "title": "Chào mừng trở lại",
+        "subtitle": "Đăng nhập để theo dõi đơn hoa, lưu địa chỉ người nhận và hưởng ưu đãi thành viên.",
+        "cta": "Đăng nhập"
+      },
+      "register": {
+        "title": "Tạo tài khoản mới",
+        "subtitle": "Tham gia Vườn Hường để nhận ngay voucher giảm 10% cho bó hoa đầu tiên.",
+        "cta": "Đăng ký tài khoản"
+      },
+      "forgot": {
+        "title": "Quên mật khẩu?",
+        "subtitle": "Nhập email hoặc số điện thoại của bạn, chúng tôi sẽ gửi liên kết đặt lại mật khẩu.",
+        "cta": "Gửi liên kết khôi phục"
+      }
+    },
+    "fields": {
+      "fullNameLabel": "Họ và tên",
+      "fullNamePlaceholder": "VD: Nguyễn Minh Anh",
+      "identifierLabel": "Email hoặc số điện thoại",
+      "identifierPlaceholder": "ban@email.com hoặc 0901234567",
+      "passwordLabel": "Mật khẩu",
+      "passwordPlaceholderLogin": "Nhập mật khẩu của bạn",
+      "passwordPlaceholderRegister": "Tối thiểu 6 ký tự",
+      "rememberMe": "Ghi nhớ đăng nhập",
+      "forgotPassword": "Quên mật khẩu?"
+    },
+    "errors": {
+      "fullNameRequired": "Vui lòng nhập họ và tên của bạn.",
+      "identifierRequiredForgot": "Vui lòng nhập email hoặc số điện thoại đã đăng ký.",
+      "identifierRequired": "Vui lòng nhập email hoặc số điện thoại.",
+      "identifierInvalid": "Định dạng chưa đúng (VD: ten@email.com hoặc 0901234567).",
+      "passwordRequired": "Vui lòng nhập mật khẩu.",
+      "passwordMinLength": "Mật khẩu cần tối thiểu 6 ký tự."
+    },
+    "submitting": "Đang xử lý...",
+    "divider": "hoặc tiếp tục với",
+    "footer": {
+      "noAccount": "Chưa có tài khoản?",
+      "registerNow": "Đăng ký ngay",
+      "hasAccount": "Đã có tài khoản?",
+      "login": "Đăng nhập",
+      "rememberPassword": "Nhớ mật khẩu rồi?",
+      "loginNow": "Đăng nhập ngay"
+    },
+    "banners": {
+      "loginSuccessTitle": "Đăng nhập thành công (bản demo)",
+      "loginSuccessDesc": "Chào mừng bạn quay lại Vườn Hường với tài khoản {value}.",
+      "registerSuccessTitle": "Tạo tài khoản thành công (bản demo)",
+      "registerSuccessDesc": "Đã sẵn sàng ưu đãi thành viên mới cho {value}.",
+      "forgotInfoTitle": "Đã gửi hướng dẫn khôi phục (bản demo)",
+      "forgotInfoDesc": "Vui lòng kiểm tra {value} để đặt lại mật khẩu của bạn.",
+      "socialTitle": "Kết nối với {provider} (bản demo)",
+      "socialDesc": "Đây là giao diện mẫu — bạn có thể gắn OAuth {provider} khi tích hợp backend."
+    }
+  },
+  "notFound": {
+    "badge": "Lạc lối giữa vườn hoa",
+    "title": "Không tìm thấy trang này",
+    "description": "Đường dẫn bạn truy cập có thể đã thay đổi hoặc không còn tồn tại. Vui lòng quay về trang đăng nhập nhé.",
+    "backToLogin": "Về trang đăng nhập",
+    "hint": "Mã lỗi 404 • Vườn Hường Flower Atelier"
+  },
+  "home": {
+    "header": {
+      "announcement": "Miễn phí giao nhanh 2H cho đơn từ 500.000đ",
+      "hotlineLabel": "Hotline:",
+      "brandHomeAria": "Vườn Hường - Trang chủ",
+      "mainNavAria": "Điều hướng chính",
+      "searchAria": "Tìm kiếm bó hoa",
+      "accountAria": "Tài khoản của tôi",
+      "cartAria": "Giỏ hàng, {count} sản phẩm",
+      "nav": {
+        "home": "Trang chủ",
+        "occasions": "Dịp tặng hoa",
+        "collections": "Bộ sưu tập",
+        "story": "Câu chuyện",
+        "contact": "Liên hệ"
+      },
+      "login": "Đăng nhập",
+      "register": "Đăng ký thành viên",
+      "mobileMenu": {
+        "open": "Mở menu",
+        "close": "Đóng menu",
+        "navAria": "Điều hướng di động"
+      }
+    },
+    "hero": {
+      "badge": "Bộ sưu tập hoa tươi mỗi ngày",
+      "titleLine1": "Gửi trọn yêu thương",
+      "titleLine2": "qua từng cánh hoa",
+      "description": "Mỗi bó hoa được tuyển chọn và bó tay thủ công mỗi sáng, gói trọn sắc hồng tươi mới để bạn trao gửi yêu thương đến người thương.",
+      "ctaPrimary": "Khám phá bộ sưu tập",
+      "ctaSecondary": "Đặt hoa theo yêu cầu",
+      "stats": {
+        "delivered": {
+          "value": "12K+",
+          "label": "Bó hoa đã giao"
+        },
+        "rating": {
+          "value": "4.9/5",
+          "label": "Đánh giá khách hàng"
+        },
+        "experience": {
+          "value": "5+ năm",
+          "label": "Kinh nghiệm cắm hoa"
+        }
+      },
+      "imageAlt": "Bó hoa hồng phấn cắm trong bình gốm tại Vườn Hường",
+      "fresh": {
+        "title": "Hoa tươi mỗi ngày",
+        "description": "Tuyển chọn từ 5h sáng"
+      },
+      "delivery": {
+        "title": "Giao nhanh 2H",
+        "description": "Nội thành TP.HCM"
+      }
+    },
+    "categories": {
+      "eyebrow": "Dịp tặng hoa",
+      "title": "Chọn hoa cho mọi khoảnh khắc",
+      "description": "Từ ngày cưới, sinh nhật đến những lời chia buồn chân thành — mỗi dịp đều có một bó hoa phù hợp dành riêng cho bạn.",
+      "viewCollection": "Xem bộ sưu tập",
+      "items": {
+        "wedding": {
+          "label": "Hoa cưới",
+          "count": "45 mẫu",
+          "description": "Sang trọng, tinh tế cho ngày trọng đại"
+        },
+        "birthday": {
+          "label": "Sinh nhật",
+          "count": "32 mẫu",
+          "description": "Rực rỡ, tươi vui"
+        },
+        "opening": {
+          "label": "Khai trương",
+          "count": "28 mẫu",
+          "description": "May mắn, thịnh vượng"
+        },
+        "mother": {
+          "label": "Tặng mẹ",
+          "count": "40 mẫu",
+          "description": "Dịu dàng, ấm áp yêu thương"
+        },
+        "anniversary": {
+          "label": "Ngày kỷ niệm",
+          "count": "35 mẫu",
+          "description": "Lãng mạn, khắc ghi khoảnh khắc"
+        },
+        "condolence": {
+          "label": "Hoa chia buồn",
+          "count": "22 mẫu",
+          "description": "Nhẹ nhàng, chân thành"
+        }
+      },
+      "viewAll": "Xem tất cả"
+    },
+    "featured": {
+      "eyebrow": "Bộ sưu tập nổi bật",
+      "title": "Những bó hoa được yêu thích nhất",
+      "description": "Được khách hàng lựa chọn nhiều nhất tuần này, mỗi bó đều được bó tay trong ngày.",
+      "viewAll": "Xem tất cả"
+    },
+    "newArrivals": {
+      "eyebrow": "Mới về tuần này",
+      "title": "Sản phẩm mới vừa cập bến",
+      "description": "Những bó hoa mới nhất vừa nhập kho, sẵn sàng giao trong 2 giờ nội thành TP.HCM.",
+      "viewAll": "Xem tất cả"
+    },
+    "products": {
+      "hongPhanPrima": {
+        "title": "Hồng Phấn Prima",
+        "category": "Hoa hồng",
+        "badge": "Bán chạy"
+      },
+      "mauDonHongNhung": {
+        "title": "Mẫu Đơn Hồng Nhung",
+        "category": "Mẫu đơn",
+        "badge": "Yêu thích"
+      },
+      "camTuCauMo": {
+        "title": "Cẩm Tú Cầu Mơ",
+        "category": "Cẩm tú cầu",
+        "badge": "Giảm 15%"
+      },
+      "thuocDuocPastel": {
+        "title": "Thược Dược Pastel",
+        "category": "Hoa theo mùa",
+        "badge": "Mới"
+      },
+      "hongDoHuyenBi": {
+        "title": "Hồng Đỏ Huyền Bí",
+        "category": "Hoa hồng",
+        "badge": "Mới"
+      },
+      "hongTrangTinhKhoi": {
+        "title": "Hồng Trắng Tinh Khôi",
+        "category": "Hoa hồng",
+        "badge": "Mới"
+      },
+      "huongDuongNangMai": {
+        "title": "Hướng Dương Nắng Mai",
+        "category": "Hoa hướng dương",
+        "badge": "Mới"
+      },
+      "lanHoDiepTrang": {
+        "title": "Lan Hồ Điệp Trắng",
+        "category": "Hoa lan",
+        "badge": "Cao cấp"
+      },
+      "tulipDaoHong": {
+        "title": "Tulip Đào Hồng",
+        "category": "Hoa theo mùa",
+        "badge": "Mới"
+      },
+      "mauDonTrangNga": {
+        "title": "Mẫu Đơn Trắng Ngà",
+        "category": "Mẫu đơn",
+        "badge": "Cao cấp"
+      },
+      "camTuCauBacHa": {
+        "title": "Cẩm Tú Cầu Bạc Hà",
+        "category": "Cẩm tú cầu",
+        "badge": "Mới"
+      },
+      "hongDaoNangSom": {
+        "title": "Hồng Đào Nắng Sớm",
+        "category": "Hoa hồng",
+        "badge": "Bán chạy"
+      },
+      "card": {
+        "sold": "Đã bán {count}",
+        "choose": "Chọn hoa",
+        "viewAria": "Xem {title}",
+        "wishlistAria": "Yêu thích {title}"
+      }
+    },
+    "promo": {
+      "badge": "Ưu đãi tháng này",
+      "title": "Giảm đến 20% cho bộ sưu tập hoa cưới",
+      "description": "Đặt trước bộ sưu tập cưới trong tháng này để nhận ngay voucher giảm 20% cho toàn bộ các mẫu hoa cưới premium.",
+      "benefits": {
+        "orderMinimum": "Áp dụng cho đơn hàng từ 500.000đ",
+        "freeDelivery": "Giao miễn phí nội thành TP.HCM",
+        "handwrittenCard": "Tặng kèm thiệp chúc viết tay"
+      },
+      "cta": "Mua ngay",
+      "note": "Áp dụng đến hết 31/12 · Số lượng có hạn",
+      "imageAlt": "Bó hoa cưới hồng phấn đang khuyến mãi",
+      "discount": "-20%",
+      "discountLabel": "Hoa cưới"
+    },
+    "about": {
+      "imageAlt": "Thợ cắm hoa của Vườn Hường đang hoàn thiện bó hoa hồng phấn",
+      "since": "Since 2020",
+      "statValue": "12K+",
+      "statLabel": "Bó hoa đã trao tay",
+      "eyebrow": "Câu chuyện Vườn Hường",
+      "title": "Mỗi bó hoa là một lời yêu thương được gói trọn",
+      "description": "Bắt đầu từ một tiệm hoa nhỏ năm 2020, Vườn Hường mang đến những bó hoa được chăm chút tỉ mỉ, tươi mới mỗi ngày và giao tận tay người nhận.",
+      "paragraph": "Chúng tôi tin rằng món quà đẹp nhất không chỉ nằm ở sắc hoa mà còn ở tấm lòng người gửi. Vì thế, mỗi bó hoa đều được thợ cắm hoa của Vườn Hường thực hiện thủ công, cân nhắc từng sắc độ và kết hợp cùng thiệp viết tay.",
+      "commitments": {
+        "fresh": "Hoa được nhập mới mỗi sáng từ các nhà vườn Đà Lạt",
+        "artisan": "Thợ cắm hoa hơn 5 năm kinh nghiệm, tỉ mỉ từng chi tiết",
+        "onTime": "Giao đúng giờ, chụp ảnh bó hoa trước khi trao tận tay"
+      },
+      "cta": "Trò chuyện với Vườn Hường",
+      "note": "Hơn 12.000 khách hàng đã tin chọn"
+    },
+    "howItWorks": {
+      "eyebrow": "Đặt hoa dễ dàng",
+      "title": "Chỉ 3 bước để gửi trao yêu thương",
+      "description": "Không cần chờ lâu — chọn bó hoa bạn thích và để Vườn Hường chuẩn bị mọi thứ thật chỉn chu.",
+      "steps": {
+        "step1": {
+          "title": "Chọn bó hoa phù hợp",
+          "description": "Duyệt bộ sưu tập hoặc nhắn tin để được tư vấn mẫu hoa theo dịp, sở thích và ngân sách."
+        },
+        "step2": {
+          "title": "Gửi lời nhắn yêu thương",
+          "description": "Chọn thiệp chúc, thêm lời nhắn và địa chỉ người nhận. Vườn Hường lo phần còn lại."
+        },
+        "step3": {
+          "title": "Hoa đến đúng hẹn",
+          "description": "Thợ cắm hoa hoàn thiện trong ngày và giao tận tay trong 2 giờ tại nội thành TP.HCM."
+        }
+      }
+    },
+    "testimonials": {
+      "eyebrow": "Khách hàng nói gì",
+      "title": "Được yêu thương từ từng bó hoa",
+      "description": "Hàng nghìn lời cảm ơn đã được gửi đến Vườn Hường mỗi ngày. Đây là vài chia sẻ chân thành từ khách hàng của chúng tôi.",
+      "ratingAria": "Đánh giá {rating} trên 5 sao",
+      "items": {
+        "item1": {
+          "name": "Lan Anh",
+          "role": "Khách hàng thân thiết",
+          "quote": "Bó hoa tươi đúng hẹn, màu sắc đẹp như ảnh. Đội ngũ tư vấn rất nhiệt tình, mình sẽ còn quay lại nhiều lần."
+        },
+        "item2": {
+          "name": "Minh Đức",
+          "role": "Khách hàng mới",
+          "quote": "Giao nhanh 2 giờ, hoa tươi và được gói rất kỹ. Người nhận mở ra là thích ngay, cảm ơn Vườn Hường!"
+        },
+        "item3": {
+          "name": "Thùy Trang",
+          "role": "Khách doanh nghiệp",
+          "quote": "Công ty mình thường đặt hoa chúc mừng khai trương tại Vườn Hường. Thiết kế sang trọng và luôn giao đúng giờ."
+        }
+      }
+    },
+    "instagram": {
+      "eyebrow": "Instagram",
+      "title": "Khoảnh khắc tại Vườn Hường",
+      "description": "Theo dõi những bó hoa mới mỗi ngày và chia sẻ khoảnh khắc của bạn với chúng tôi.",
+      "follow": "Theo dõi Instagram",
+      "photoAria": "Xem ảnh hoa số {number} trên Instagram",
+      "alt": "Khoảnh khắc hoa tại Vườn Hường"
+    },
+    "faq": {
+      "eyebrow": "Hỏi & đáp",
+      "title": "Những điều bạn có thể muốn biết",
+      "description": "Nếu bạn cần thêm thông tin về cách đặt hoa, giao hàng hay bảo quản hoa tươi, hãy liên hệ với chúng tôi bất cứ lúc nào.",
+      "cta": "Liên hệ tư vấn",
+      "items": {
+        "q1": {
+          "question": "Vườn Hường giao hoa nhanh như thế nào?",
+          "answer": "Chúng tôi giao trong vòng 2 giờ tại nội thành TP.HCM cho các đơn đặt trước 12h. Với đơn đặt gấp, đội ngũ sẽ liên hệ xác nhận thời gian giao chính xác ngay khi nhận đơn."
+        },
+        "q2": {
+          "question": "Hoa tươi được bảo quản trong bao lâu?",
+          "answer": "Mỗi bó hoa được bó tay trong ngày và có thể giữ tươi 5–7 ngày nếu bạn cắt gốc, thay nước mỗi ngày và để hoa ở nơi mát, tránh ánh nắng trực tiếp."
+        },
+        "q3": {
+          "question": "Tôi có thể đặt hoa cho sự kiện lớn không?",
+          "answer": "Có. Chúng tôi nhận đặt trước bộ sưu tập cưới, khai trương và sự kiện doanh nghiệp từ 3–5 ngày để chuẩn bị nguyên liệu và thiết kế theo yêu cầu."
+        },
+        "q4": {
+          "question": "Chính sách đổi trả của Vườn Hường ra sao?",
+          "answer": "Vì hoa tươi là sản phẩm dễ hư tổn, chúng tôi hỗ trợ đổi mới hoặc hoàn tiền nếu hoa bị dập nát hoặc không đúng mẫu ngay khi bạn nhận hàng."
+        },
+        "q5": {
+          "question": "Tôi có thể gửi kèm thiệp và lời nhắn không?",
+          "answer": "Bạn có thể để lại lời nhắn khi đặt hàng. Vườn Hường sẽ viết thiệp chúc miễn phí và gửi kèm bó hoa đến người nhận đúng nội dung bạn mong muốn."
+        }
+      }
+    },
+    "newsletter": {
+      "eyebrow": "Ưu đãi thành viên",
+      "title": "Nhận voucher 10% cho bó hoa đầu tiên",
+      "description": "Đăng ký nhận bản tin để cập nhật bộ sưu tập mới mỗi tuần và những ưu đãi dành riêng cho thành viên Vườn Hường.",
+      "badge": "Quà tặng cho thành viên mới",
+      "disclaimer": "Không spam. Bạn có thể hủy đăng ký bất cứ lúc nào.",
+      "form": {
+        "success": "Cảm ơn bạn! Voucher giảm 10% đã được gửi đến email của bạn.",
+        "emailLabel": "Email của bạn",
+        "emailPlaceholder": "Nhập email của bạn",
+        "submit": "Nhận voucher"
+      }
+    },
+    "contact": {
+      "eyebrow": "Liên hệ",
+      "title": "Cần tư vấn? Chúng tôi luôn ở đây",
+      "description": "Để lại lời nhắn hoặc gọi hotline, đội ngũ Vườn Hường sẽ phản hồi trong vòng 30 phút để giúp bạn chọn bó hoa phù hợp nhất.",
+      "info": {
+        "hotline": {
+          "label": "Hotline",
+          "value": "1900 8868"
+        },
+        "email": {
+          "label": "Email",
+          "value": "lienhe@vuonhuong.com"
+        },
+        "store": {
+          "label": "Cửa hàng",
+          "value": "123 Võ Văn Tần, Quận 3, TP.HCM"
+        },
+        "hours": {
+          "label": "Giờ mở cửa",
+          "value": "7:00 – 22:00 (Thứ 2 – Chủ nhật)"
+        }
+      },
+      "formTitle": "Gửi tin nhắn cho chúng tôi",
+      "formDescription": "Điền thông tin bên dưới, chúng tôi sẽ liên hệ tư vấn miễn phí.",
+      "form": {
+        "successTitle": "Đã nhận lời nhắn của bạn",
+        "successDescription": "Đội ngũ Vườn Hường sẽ liên hệ với bạn trong vòng 30 phút để tư vấn bó hoa phù hợp nhất.",
+        "sendAnother": "Gửi tin nhắn khác",
+        "nameLabel": "Họ và tên",
+        "namePlaceholder": "Nhập họ tên của bạn",
+        "phoneLabel": "Số điện thoại",
+        "phonePlaceholder": "0901 234 567",
+        "occasionLabel": "Dịp tặng hoa",
+        "occasions": {
+          "birthday": "Sinh nhật",
+          "wedding": "Hoa cưới",
+          "anniversary": "Ngày kỷ niệm",
+          "opening": "Khai trương",
+          "other": "Dịp khác"
+        },
+        "messageLabel": "Lời nhắn",
+        "messagePlaceholder": "Hãy cho chúng tôi biết bạn muốn dành tặng bó hoa này cho ai...",
+        "submit": "Gửi tin nhắn tư vấn"
+      }
+    },
+    "footer": {
+      "description": "Mỗi bó hoa được tuyển chọn và bó tay thủ công mỗi sáng, mang sắc hồng tươi mới đến mọi khoảnh khắc yêu thương.",
+      "instagramAria": "Instagram của Vườn Hường",
+      "facebookAria": "Facebook của Vườn Hường",
+      "hotlineAria": "Gọi hotline Vườn Hường",
+      "exploreTitle": "Khám phá",
+      "supportTitle": "Hỗ trợ",
+      "contactTitle": "Liên hệ",
+      "support": {
+        "faq": "Câu hỏi thường gặp",
+        "contact": "Liên hệ tư vấn",
+        "delivery": "Chính sách giao hàng",
+        "login": "Đăng nhập",
+        "register": "Đăng ký thành viên"
+      },
+      "copyright": "© 2026 Vườn Hường Flower Atelier. Tất cả quyền được bảo lưu."
+    }
+  },
+  "collections": {
+    "meta": {
+      "title": "Bộ sưu tập hoa tươi | Vườn Hường",
+      "description": "Khám phá bộ sưu tập hoa tươi tuyển chọn mỗi sáng tại Vườn Hường — hoa hồng, mẫu đơn, cẩm tú cầu, lan hồ điệp, giao nhanh 2H."
+    },
+    "hero": {
+      "eyebrow": "Bộ sưu tập Vườn Hường",
+      "title": "Mỗi bó hoa là một lời yêu thương",
+      "titleAccent": "được gói trọn",
+      "description": "Hơn 40 mẫu hoa theo mùa được tuyển chọn và bó tay mỗi sáng. Lọc theo nhóm hoa và khoảng giá để tìm bó hoa phù hợp nhất cho người thương.",
+      "breadcrumbHome": "Trang chủ",
+      "breadcrumbCurrent": "Bộ sưu tập",
+      "imageAlt": "Bó hoa hồng và mẫu đơn tông hồng phấn tại Vườn Hường",
+      "stats": {
+        "designsValue": "40+",
+        "designsLabel": "Mẫu hoa theo mùa",
+        "freshValue": "100%",
+        "freshLabel": "Hoa tươi nhập mỗi sáng",
+        "deliveryValue": "2H",
+        "deliveryLabel": "Giao nhanh nội thành"
+      },
+      "sealTitle": "Tuyển chọn mỗi sáng",
+      "sealSubtitle": "bởi florist Vườn Hường",
+      "breadcrumbAria": "Đường dẫn",
+      "atelierBadge": "Vườn Hường Atelier"
+    },
+    "toolbar": {
+      "searchLabel": "Tìm kiếm bó hoa",
+      "searchPlaceholder": "Tìm theo tên hoa, nhóm hoa...",
+      "sortLabel": "Sắp xếp",
+      "filterToggle": "Bộ lọc",
+      "filterClose": "Đóng bộ lọc",
+      "results": "{count} bó hoa",
+      "resultsOne": "1 bó hoa",
+      "clear": "Xóa tất cả",
+      "activeFilters": "Đang chọn",
+      "showing": "Hiển thị {shown} trên {total} bó hoa",
+      "showMore": "Xem thêm bó hoa",
+      "emptyTitle": "Chưa tìm thấy bó hoa phù hợp",
+      "emptyDescription": "Thử đổi từ khóa hoặc bỏ bớt bộ lọc để khám phá thêm nhiều mẫu hoa khác nhé.",
+      "emptyCta": "Xem tất cả bó hoa"
+    },
+    "filters": {
+      "categoryTitle": "Danh mục hoa",
+      "priceTitle": "Khoảng giá",
+      "all": "Tất cả",
+      "categories": {
+        "roses": "Hoa hồng",
+        "peonies": "Mẫu đơn",
+        "hydrangeas": "Cẩm tú cầu",
+        "seasonal": "Hoa theo mùa",
+        "sunflowers": "Hướng dương",
+        "orchids": "Hoa lan"
+      },
+      "prices": {
+        "under": "Dưới {amount}",
+        "mid": "{min} – {max}",
+        "over": "Trên {amount}"
+      },
+      "sortOptions": {
+        "featured": "Nổi bật",
+        "priceAsc": "Giá thấp đến cao",
+        "priceDesc": "Giá cao đến thấp",
+        "rating": "Đánh giá cao nhất",
+        "bestSelling": "Bán chạy nhất"
+      },
+      "categoriesAria": "Lọc theo danh mục hoa",
+      "pricesAria": "Lọc theo khoảng giá"
+    },
+    "perks": {
+      "eyebrow": "Cam kết Vườn Hường",
+      "title": "Trao hoa tươi, nhận yêu thương trọn vẹn",
+      "items": {
+        "delivery": {
+          "title": "Giao nhanh trong 2 giờ",
+          "description": "Đặt trước 20:00 để hoa đến tay người thương ngay trong ngày."
+        },
+        "fresh": {
+          "title": "Hoa tươi tuyển chọn mỗi sáng",
+          "description": "Mỗi cành hoa được florist kiểm chọn kỹ càng trước khi bó."
+        },
+        "card": {
+          "title": "Thiệp viết tay miễn phí",
+          "description": "Gửi lời nhắn yêu thương, chúng tôi viết tay và kèm theo hoa."
+        }
+      }
+    },
+    "cta": {
+      "eyebrow": "Đặt hoa theo yêu cầu",
+      "title": "Chưa tìm thấy bó hoa trong mơ?",
+      "description": "Hãy kể cho florist Vườn Hường về sắc hoa, dịp tặng và ngân sách của bạn — chúng tôi sẽ thiết kế riêng một bó hoa dành tặng người thương.",
+      "primary": "Liên hệ tư vấn",
+      "secondary": "Xem tất cả bó hoa"
+    },
+    "detail": {
+      "breadcrumbHome": "Trang chủ",
+      "breadcrumbCollections": "Bộ sưu tập",
+      "galleryAria": "Hình ảnh bó hoa {title}",
+      "thumbnailAria": "Xem ảnh {index} của {title}",
+      "viewToneTop": "Toàn cảnh",
+      "viewToneCenter": "Cận cảnh",
+      "viewToneBottom": "Chi tiết gói",
+      "viewToneRose": "Tông hồng",
+      "ratingAria": "Đánh giá {rating} trên 5 sao",
+      "sold": "Đã bán {count}",
+      "descriptionHeading": "Về bó hoa này",
+      "sizeLabel": "Chọn kích thước",
+      "sizes": {
+        "standard": {
+          "label": "Tiêu chuẩn",
+          "note": "15–20 cành"
+        },
+        "deluxe": {
+          "label": "Sang trọng",
+          "note": "25–30 cành"
+        },
+        "grand": {
+          "label": "Đặc biệt",
+          "note": "35–40 cành"
+        }
+      },
+      "sizeDeltaNote": "+{amount}",
+      "quantity": "Số lượng",
+      "decreaseQty": "Giảm số lượng",
+      "increaseQty": "Tăng số lượng",
+      "addToCart": "Thêm vào giỏ hàng",
+      "added": "Đã thêm {quantity} bó vào giỏ hàng (bản demo)",
+      "wishlist": "Thêm vào yêu thích",
+      "wishlisted": "Đã lưu vào yêu thích",
+      "deliveryNote": "Đặt trước 20:00 hôm nay để nhận hoa trong 2 giờ tại nội thành.",
+      "benefits": {
+        "delivery": "Miễn phí giao nhanh cho đơn từ 500.000đ",
+        "fresh": "Hoa tươi 100% bó trong ngày",
+        "card": "Tặng kèm thiệp viết tay theo lời nhắn"
+      },
+      "detailsTitle": "Thông tin bó hoa",
+      "details": {
+        "category": "Nhóm hoa",
+        "occasion": "Dịp phù hợp",
+        "care": "Bảo quản",
+        "careValue": "Cắm nước sạch, tỉa gốc mỗi 2 ngày và tránh ánh nắng trực tiếp."
+      },
+      "deliveryTitle": "Giao hàng & đổi trả",
+      "deliveryInfo": "Giao nhanh 2H nội thành, có ảnh xác nhận trước khi trao. Đổi mới trong 24H nếu hoa không tươi.",
+      "relatedTitle": "Có thể bạn cũng thích",
+      "relatedDescription": "Những bó hoa cùng tông hường được khách hàng yêu thích tại Vườn Hường.",
+      "viewAll": "Xem tất cả bộ sưu tập",
+      "breadcrumbAria": "Đường dẫn",
+      "relatedEyebrow": "Gợi ý thêm"
+    },
+    "products": {
+      "hongPhanPrima": {
+        "description": "Hồng Phấn Prima mang sắc hồng nhung dịu ngọt, kết hợp cùng lá bạc hà và hoa phụ trắng để tạo nên bó hoa thanh lịch, phù hợp cho lời tỏ tình hay món quà kỷ niệm.",
+        "occasion": "Tỏ tình · Kỷ niệm · Sinh nhật"
+      },
+      "mauDonHongNhung": {
+        "description": "Mẫu đơn Hồng Nhung nở bung với nhiều lớp cánh mềm mại, điểm xuyết baby trắng và giấy gói lụa hồng — lựa chọn được yêu thích cho ngày kỷ niệm và lời cảm ơn.",
+        "occasion": "Kỷ niệm · Cưới · Tặng mẹ"
+      },
+      "camTuCauMo": {
+        "description": "Cẩm tú cầu Mơ với những chùm hoa tròn đầy đặn tạo cảm giác mềm mại, ngọt ngào. Sắc apricot ấm áp rất hợp với sinh nhật và lời chúc an yên.",
+        "occasion": "Sinh nhật · Khai trương · Tặng mẹ"
+      },
+      "thuocDuocPastel": {
+        "description": "Thược dược Pastel phối màu pastel dịu mắt, mang lại vẻ tươi mới như nắng sớm mùa xuân. Bó hoa theo mùa dành cho những lời chúc nhẹ nhàng.",
+        "occasion": "Sinh nhật · Cảm ơn · Chúc mừng"
+      },
+      "hongDoHuyenBi": {
+        "description": "Hồng đỏ huyền bí nổi bật với sắc đỏ sâu quyến rũ, ánh nhung sang trọng và hương thơm ấm áp — dành cho những khoảnh khắc lãng mạn khó quên.",
+        "occasion": "Tỏ tình · Kỷ niệm · Lễ tình nhân"
+      },
+      "hongTrangTinhKhoi": {
+        "description": "Hồng trắng tinh khôi mang vẻ đẹp thanh khiết, nhẹ nhàng như một lời hứa. Bó hoa được bọc trong giấy trắng ngà và lụa mờ tinh tế.",
+        "occasion": "Cưới · Cầu hôn · Tặng mẹ"
+      },
+      "huongDuongNangMai": {
+        "description": "Hướng dương Nắng Mai rực rỡ như ánh mặt trời, biểu tượng của niềm vui và sự tích cực. Món quà tuyệt vời cho ngày khai trương hay lời chúc thăng tiến.",
+        "occasion": "Khai trương · Chúc mừng · Sinh nhật"
+      },
+      "lanHoDiepTrang": {
+        "description": "Lan hồ điệp trắng thanh lịch cùng lá xanh bóng và giấy gói cao cấp, tạo nên món quà trang nhã, sang trọng cho đối tác và người thân.",
+        "occasion": "Khai trương · Biếu tặng · Tặng mẹ"
+      },
+      "tulipDaoHong": {
+        "description": "Tulip Đào Hồng mang sắc hồng cam ngọt ngào, dáng hoa thanh thoát và tươi lâu. Bó hoa nhỏ xinh phù hợp để gửi lời chào ngày mới.",
+        "occasion": "Tặng mẹ · Cảm ơn · Chúc mừng"
+      },
+      "mauDonTrangNga": {
+        "description": "Mẫu đơn Trắng Ngà cao cấp mang vẻ đẹp cổ điển, cánh hoa dày mịn và hương thơm nhẹ. Được gói trong lụa kem sang trọng, xứng đáng cho ngày trọng đại.",
+        "occasion": "Cưới · Kỷ niệm · Biếu tặng"
+      },
+      "camTuCauBacHa": {
+        "description": "Cẩm tú cầu Bạc Hà với sắc xanh bạc hà tươi mát phối cùng hoa trắng nhỏ, mang lại cảm giác bình yên và thư thái như một khu vườn sớm mai.",
+        "occasion": "Cảm ơn · Sinh nhật · Chúc mừng"
+      },
+      "hongDaoNangSom": {
+        "description": "Hồng Đào Nắng Sớm có sắc hồng đào ấm áp, tươi tắn như nắng ban mai. Bó hoa được tuyển chọn kỹ từng cành, phù hợp cho mọi lời yêu thương.",
+        "occasion": "Tỏ tình · Sinh nhật · Cảm ơn"
+      }
+    }
+  }
+}
